@@ -280,5 +280,9 @@ A Postman collection is included in this repository for convenience.
 
 # Author
 
-Backend Engineering Assignment
-Implemented using Spring Boot, Redis, and PostgreSQL.
+Priya Sah
+Backend Developer (Java | Spring Boot | Redis | PostgreSQL)
+
+This project was developed as part of a Backend Engineering Assignment demonstrating concurrency control, Redis guardrails, and stateless microservice design.
+GitHub: https://github.com/Priyasah21
+
